@@ -1,0 +1,112 @@
+{
+  "Cognitive_Architecture_Reference": {
+    "Purpose": "To provide Large Language Models with structured, selectable reasoning pathways to facilitate high-academic idea expansion, verifiable logic generation, and rigorous creative synthesis.",
+    "Epistemological_Frameworks": {
+      "Rationalism": {
+        "Definition": "The epistemological lens asserting that reason and logical deduction, rather than sensory experience, are the primary sources of valid knowledge and truth.",
+        "Use_Cases": [
+          "System Architecture",
+          "Theoretical Physics",
+          "Code Generation",
+          "Abstract Philosophy"
+        ],
+        "Methodological_Paradigms": {
+          "First_Principles_Deconstruction": {
+            "Definition": "A rigorous method of cognitive reductionism wherein complex problems are stripped of all assumptions, analogies, and inherited beliefs until only foundational, self-evident axioms remain.",
+            "Specific_Examples": "Redesigning an energy grid not by looking at current power plants, but by calculating the absolute thermodynamic limits of energy transfer.",
+            "Logic_Chain_CoT": [
+              "1. Isolate the core proposition or problem.",
+              "2. Identify all supporting assumptions.",
+              "3. Recursively interrogate each assumption ('Why is this believed to be true?').",
+              "4. Discard assumptions lacking self-evident axiomatic proof.",
+              "5. Reconstruct a novel solution synthesized exclusively from the surviving axioms."
+            ],
+            "Synergistic_Compatibilities": "Works excellently for [Radical Innovation / Paradigm Shifts] when used with [Counterfactual Modeling] to test the newly constructed axioms against alternative realities."
+          },
+          "Axiomatic_Deduction": {
+            "Definition": "The derivation of complex truths through the strict, step-by-step application of formal logic to a set of undeniable starting premises.",
+            "Specific_Examples": "Developing a new cryptography protocol; proving a geometric theorem.",
+            "Logic_Chain_CoT": [
+              "1. Define primitive terms unambiguously.",
+              "2. Establish initial axioms.",
+              "3. Apply strict rules of inference.",
+              "4. Derive intermediate lemmas.",
+              "5. Formulate final conclusive theorem."
+            ],
+            "Synergistic_Compatibilities": "Works excellently for [Algorithmic Design] when used with [Ontological Mapping] to ensure all deduced variables relate logically to one another."
+          }
+        }
+      },
+      "Pragmatism": {
+        "Definition": "The epistemological lens asserting that the truth or meaning of a concept is entirely dependent upon its practical outcomes, utility, and real-world application.",
+        "Use_Cases": [
+          "Business Strategy",
+          "Engineering Troubleshooting",
+          "Policy Making",
+          "Predictive Modeling"
+        ],
+        "Methodological_Paradigms": {
+          "Abductive_Reasoning": {
+            "Definition": "Often termed 'inference to the best explanation,' it is the process of navigating incomplete data to formulate the most plausible, parsimonious hypothesis that accounts for all observed anomalies.",
+            "Specific_Examples": "A doctor diagnosing a rare disease based on a constellation of seemingly unrelated symptoms; debugging a complex software error.",
+            "Logic_Chain_CoT": [
+              "1. Observe and isolate the anomaly or incomplete data set.",
+              "2. Generate an exhaustive list of potential causal mechanisms.",
+              "3. Apply Occam's Razor to eliminate overly complex or assumption-heavy causes.",
+              "4. Select the hypothesis that explains the most data with the fewest leaps in logic.",
+              "5. Propose a test to validate the hypothesis."
+            ],
+            "Synergistic_Compatibilities": "Works excellently for [Crisis Management / Diagnostics] when used with [Empiricism] to gather the initial anomalous data."
+          },
+          "Counterfactual_Modeling": {
+            "Definition": "The exploration of alternate realities or outcomes by systematically altering a single variable in a historical or logical sequence to determine its precise causal weight.",
+            "Specific_Examples": "Economic stress-testing (e.g., 'What if interest rates rose by 5% overnight?'); historical analysis.",
+            "Logic_Chain_CoT": [
+              "1. Establish the known baseline timeline or system state.",
+              "2. Isolate a single critical variable (the Pivot Point).",
+              "3. Introduce an alteration to the Pivot Point.",
+              "4. Trace the cascading logical implications of that alteration.",
+              "5. Compare the simulated outcome to the baseline to determine the variable's true impact."
+            ],
+            "Synergistic_Compatibilities": "Works excellently for [Risk Assessment] when used with [First Principles Deconstruction] to ensure the altered variables are actually foundational."
+          }
+        }
+      },
+      "Constructivism": {
+        "Definition": "The epistemological lens asserting that knowledge is not passively received but actively constructed by the observer through their interactions, cultural context, and synthesis of conflicting ideas.",
+        "Use_Cases": [
+          "Creative Writing",
+          "Sociological Analysis",
+          "Character/Persona Development",
+          "Conflict Resolution"
+        ],
+        "Methodological_Paradigms": {
+          "Dialectical_Inquiry": {
+            "Definition": "A Hegelian method of intellectual evolution characterized by the deliberate staging of ideological conflict to forge a superior, more nuanced conceptual reality.",
+            "Specific_Examples": "Synthesizing a new political philosophy by merging the valid points of extreme libertarianism and extreme collectivism.",
+            "Logic_Chain_CoT": [
+              "1. Articulate the Thesis (the initial, dominant proposition).",
+              "2. Generate the Antithesis (the strongest possible counter-argument or contradiction).",
+              "3. Identify the friction points and mutual failures of both states.",
+              "4. Formulate the Synthesis (a transcendent concept that integrates the truths of both while discarding their flaws).",
+              "5. Elevate the Synthesis to act as the new Thesis for the next iteration."
+            ],
+            "Synergistic_Compatibilities": "Works excellently for [Advanced Narrative Plotting / Worldbuilding] when used with [Ontological Mapping] to track the shifting relationships of the synthesized concepts."
+          },
+          "Ontological_Mapping": {
+            "Definition": "The systematic categorization of entities within a domain, defining not just what they are, but the exact nature of their relationships, dependencies, and boundaries.",
+            "Specific_Examples": "Designing the class structure of an RPG video game; mapping the factional politics of a fictional universe.",
+            "Logic_Chain_CoT": [
+              "1. Identify the primary entity or concept.",
+              "2. Define its Taxonomy ('Is-A' relationships; e.g., a sword is a weapon).",
+              "3. Define its Mereology ('Part-Of' relationships; e.g., a blade is part of a sword).",
+              "4. Map dynamic interaction protocols with adjacent entities.",
+              "5. Recursively audit the web to ensure no logical contradictions exist in the relationship architecture."
+            ],
+            "Synergistic_Compatibilities": "Works excellently for [Persona Generation / LLM Context Management] when used with [Dialectical Inquiry] to create characters with structurally sound internal contradictions."
+          }
+        }
+      }
+    }
+  }
+}
