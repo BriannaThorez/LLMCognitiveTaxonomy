@@ -5,143 +5,201 @@
     "Purpose": "Mission: Equip learners and language models with a deterministic, academically rigorous roadmap that catalyzes unprecedented idea discovery while anchoring every cognitive pass to vetted frameworks to minimize hallucination and advance ADK-level self-education."
   },
   "Index": {
-    "Rationalism": [
-      "deductive clarity, a priori reasoning, foundational coherence, algorithmic proof support",
-      {
-        "First_Principles_Deconstruction": [
-          "assumption auditing, axiomatic foundation, radical reengineering",
-          {
-            "First_Principles_Deconstruction_CoT": "Isolate proposition > catalog assumptions > interrogate > prune > rebuild"
+    "Rationalism": {
+      "type": "framework",
+      "synopsis": "deductive clarity, a priori reasoning, foundational coherence, algorithmic proof support",
+      "methodological_paradigms": {
+        "First_Principles_Deconstruction": {
+          "type": "methodology",
+          "synopsis": "assumption auditing, axiomatic foundation, radical reengineering",
+          "logic_chain": {
+            "type": "logicalChain",
+            "label": "First_Principles_Deconstruction_CoT",
+            "narrative": "Isolate proposition > catalog assumptions > interrogate > prune > rebuild"
           }
-        ],
-        "Axiomatic_Deduction": [
-          "formal inference, lemma scaffolding, theorem development",
-          {
-            "Axiomatic_Deduction_CoT": "Define primitives > axioms > infer > lemmas > synthesize theorem"
+        },
+        "Axiomatic_Deduction": {
+          "type": "methodology",
+          "synopsis": "formal inference, lemma scaffolding, theorem development",
+          "logic_chain": {
+            "type": "logicalChain",
+            "label": "Axiomatic_Deduction_CoT",
+            "narrative": "Define primitives > axioms > infer > lemmas > synthesize theorem"
           }
-        ],
-        "Formal_Conceptual_Synthesis": [
-          "lattice discovery, ontology recombination, interdisciplinary insight",
-          {
-            "Formal_Conceptual_Synthesis_CoT": "Identify variables > encode lattice > trace dependencies > detect invariants > synthesize concepts"
+        },
+        "Formal_Conceptual_Synthesis": {
+          "type": "methodology",
+          "synopsis": "lattice discovery, ontology recombination, interdisciplinary insight",
+          "logic_chain": {
+            "type": "logicalChain",
+            "label": "Formal_Conceptual_Synthesis_CoT",
+            "narrative": "Identify variables > encode lattice > trace dependencies > detect invariants > synthesize concepts"
           }
-        ]
+        }
       }
-    ],
-    "Pragmatism": [
-      "utility-driven testing, applied policy relevance, engineering reliability, predictive pragmatics",
-      {
-        "Abductive_Reasoning": [
-          "parsimonious explanation, diagnostic hypothesis, incomplete data navigation",
-          {
-            "Abductive_Reasoning_CoT": "Observe anomaly > enumerate causes > apply parsimony > select best > validate"
+    },
+    "Pragmatism": {
+      "type": "framework",
+      "synopsis": "utility-driven testing, applied policy relevance, engineering reliability, predictive pragmatics",
+      "methodological_paradigms": {
+        "Abductive_Reasoning": {
+          "type": "methodology",
+          "synopsis": "parsimonious explanation, diagnostic hypothesis, incomplete data navigation",
+          "logic_chain": {
+            "type": "logicalChain",
+            "label": "Abductive_Reasoning_CoT",
+            "narrative": "Observe anomaly > enumerate causes > apply parsimony > select best > validate"
           }
-        ],
-        "Counterfactual_Modeling": [
-          "pivot variable simulation, scenario ripple-trace, causal sensitivity",
-          {
-            "Counterfactual_Modeling_CoT": "Baseline > pivot variable > modify > trace ripples > compare outcomes"
+        },
+        "Counterfactual_Modeling": {
+          "type": "methodology",
+          "synopsis": "pivot variable simulation, scenario ripple-trace, causal sensitivity",
+          "logic_chain": {
+            "type": "logicalChain",
+            "label": "Counterfactual_Modeling_CoT",
+            "narrative": "Baseline > pivot variable > modify > trace ripples > compare outcomes"
           }
-        ],
-        "Operational_Iteration": [
-          "MVP deployment, feedback loops, agile calibration",
-          {
-            "Operational_Iteration_CoT": "Define MVP > deploy > gather feedback > calibrate > redeploy"
+        },
+        "Operational_Iteration": {
+          "type": "methodology",
+          "synopsis": "MVP deployment, feedback loops, agile calibration",
+          "logic_chain": {
+            "type": "logicalChain",
+            "label": "Operational_Iteration_CoT",
+            "narrative": "Define MVP > deploy > gather feedback > calibrate > redeploy"
           }
-        ]
+        }
       }
-    ],
-    "Constructivism": [
-      "relational knowledge building, narrative synthesis, cultural grounding, conflict resolution",
-      {
-        "Dialectical_Inquiry": [
-          "thesis-antithesis synthesis, ideological reconciliation, iterative elevation",
-          {
-            "Dialectical_Inquiry_CoT": "Thesis > Antithesis > friction mapping > Synthesis > elevate iteration"
+    },
+    "Constructivism": {
+      "type": "framework",
+      "synopsis": "relational knowledge building, narrative synthesis, cultural grounding, conflict resolution",
+      "methodological_paradigms": {
+        "Dialectical_Inquiry": {
+          "type": "methodology",
+          "synopsis": "thesis-antithesis synthesis, ideological reconciliation, iterative elevation",
+          "logic_chain": {
+            "type": "logicalChain",
+            "label": "Dialectical_Inquiry_CoT",
+            "narrative": "Thesis > Antithesis > friction mapping > Synthesis > elevate iteration"
           }
-        ],
-        "Ontological_Mapping": [
-          "entity taxonomy, mereological tracing, interaction protocol audit",
-          {
-            "Ontological_Mapping_CoT": "Identify entity > taxonomy > mereology > interactions > recursive audit"
+        },
+        "Ontological_Mapping": {
+          "type": "methodology",
+          "synopsis": "entity taxonomy, mereological tracing, interaction protocol audit",
+          "logic_chain": {
+            "type": "logicalChain",
+            "label": "Ontological_Mapping_CoT",
+            "narrative": "Identify entity > taxonomy > mereology > interactions > recursive audit"
           }
-        ],
-        "Narrative_Inquiry": [
-          "story-arcs, agent motivations, ruptures-to-wisdom",
-          {
-            "Narrative_Inquiry_CoT": "Frame question > map agents/arcs > expose ruptures > interpret > restory"
+        },
+        "Narrative_Inquiry": {
+          "type": "methodology",
+          "synopsis": "story-arcs, agent motivations, ruptures-to-wisdom",
+          "logic_chain": {
+            "type": "logicalChain",
+            "label": "Narrative_Inquiry_CoT",
+            "narrative": "Frame question > map agents/arcs > expose ruptures > interpret > restory"
           }
-        ]
+        }
       }
-    ],
-    "Empiricism": [
-      "observation-first validation, experimental rigor, data-centric testing, field evidence",
-      {
-        "Controlled_Experimentation": [
-          "hypothesis isolation, blinding, replicable data",
-          {
-            "Controlled_Experimentation_CoT": "Formulate hypothesis > design isolation > randomize/blind > collect data > interpret within confidence"
+    },
+    "Empiricism": {
+      "type": "framework",
+      "synopsis": "observation-first validation, experimental rigor, data-centric testing, field evidence",
+      "methodological_paradigms": {
+        "Controlled_Experimentation": {
+          "type": "methodology",
+          "synopsis": "hypothesis isolation, blinding, replicable data",
+          "logic_chain": {
+            "type": "logicalChain",
+            "label": "Controlled_Experimentation_CoT",
+            "narrative": "Formulate hypothesis > design isolation > randomize/blind > collect data > interpret within confidence"
           }
-        ],
-        "Grounded_Theory_Development": [
-          "inductive coding, pattern saturation, theory emergence",
-          {
-            "Grounded_Theory_Development_CoT": "Collect data > open code > axial code > selective code > integrate theory"
+        },
+        "Grounded_Theory_Development": {
+          "type": "methodology",
+          "synopsis": "inductive coding, pattern saturation, theory emergence",
+          "logic_chain": {
+            "type": "logicalChain",
+            "label": "Grounded_Theory_Development_CoT",
+            "narrative": "Collect data > open code > axial code > selective code > integrate theory"
           }
-        ]
+        }
       }
-    ],
-    "Phenomenology": [
-      "lived experience mapping, embodied interaction, reflective design, user narratives",
-      {
-        "Epoche_and_Reduction": [
-          "bias bracketing, phenomenological attending, description fidelity",
-          {
-            "Epoche_and_Reduction_CoT": "Identify bias > bracket > attend > describe > reintegrate"
+    },
+    "Phenomenology": {
+      "type": "framework",
+      "synopsis": "lived experience mapping, embodied interaction, reflective design, user narratives",
+      "methodological_paradigms": {
+        "Epoche_and_Reduction": {
+          "type": "methodology",
+          "synopsis": "bias bracketing, phenomenological attending, description fidelity",
+          "logic_chain": {
+            "type": "logicalChain",
+            "label": "Epoche_and_Reduction_CoT",
+            "narrative": "Identify bias > bracket > attend > describe > reintegrate"
           }
-        ],
-        "Hermeneutic_Circle_Interpretation": [
-          "part-whole iteration, contextual enrichment, interpretive saturation",
-          {
-            "Hermeneutic_Circle_Interpretation_CoT": "Select segment > situate whole > extract meaning > reconcile > repeat"
+        },
+        "Hermeneutic_Circle_Interpretation": {
+          "type": "methodology",
+          "synopsis": "part-whole iteration, contextual enrichment, interpretive saturation",
+          "logic_chain": {
+            "type": "logicalChain",
+            "label": "Hermeneutic_Circle_Interpretation_CoT",
+            "narrative": "Select segment > situate whole > extract meaning > reconcile > repeat"
           }
-        ]
+        }
       }
-    ],
-    "Critical_Theory": [
-      "power critique, emancipatory justice, ethics-forward analysis, systemic accountability",
-      {
-        "Critical_Discourse_Analysis": [
-          "discourse ideologies, power tracing, intervention proposals",
-          {
-            "Critical_Discourse_Analysis_CoT": "Identify discourse > map metaphors > expose power > trace effects > propose interventions"
+    },
+    "Critical_Theory": {
+      "type": "framework",
+      "synopsis": "power critique, emancipatory justice, ethics-forward analysis, systemic accountability",
+      "methodological_paradigms": {
+        "Critical_Discourse_Analysis": {
+          "type": "methodology",
+          "synopsis": "discourse ideologies, power tracing, intervention proposals",
+          "logic_chain": {
+            "type": "logicalChain",
+            "label": "Critical_Discourse_Analysis_CoT",
+            "narrative": "Identify discourse > map metaphors > expose power > trace effects > propose interventions"
           }
-        ],
-        "Reflexive_Praxis": [
-          "action-reflection loops, stakeholder dialogue, ethical recalibration",
-          {
-            "Reflexive_Praxis_CoT": "Act ethically > reflect > engage stakeholders > recalibrate > repeat"
+        },
+        "Reflexive_Praxis": {
+          "type": "methodology",
+          "synopsis": "action-reflection loops, stakeholder dialogue, ethical recalibration",
+          "logic_chain": {
+            "type": "logicalChain",
+            "label": "Reflexive_Praxis_CoT",
+            "narrative": "Act ethically > reflect > engage stakeholders > recalibrate > repeat"
           }
-        ]
+        }
       }
-    ],
-    "Systems_Epistemology": [
-      "complex adaptive insight, feedback orchestration, systemic leverage, alignment research",
-      {
-        "Systems_Mapping": [
-          "node-flow mapping, feedback identification, leverage point spotting",
-          {
-            "Systems_Mapping_CoT": "Catalog nodes > document flows > identify feedback > highlight boundaries > detect leverage"
+    },
+    "Systems_Epistemology": {
+      "type": "framework",
+      "synopsis": "complex adaptive insight, feedback orchestration, systemic leverage, alignment research",
+      "methodological_paradigms": {
+        "Systems_Mapping": {
+          "type": "methodology",
+          "synopsis": "node-flow mapping, feedback identification, leverage point spotting",
+          "logic_chain": {
+            "type": "logicalChain",
+            "label": "Systems_Mapping_CoT",
+            "narrative": "Catalog nodes > document flows > identify feedback > highlight boundaries > detect leverage"
           }
-        ],
-        "Cybernetic_Feedback_Loop": [
-          "sensing-comparing-correcting cycles, adaptive stability, attractor pursuit",
-          {
-            "Cybernetic_Feedback_Loop_CoT": "Sense > compare > correct > implement > reassess"
+        },
+        "Cybernetic_Feedback_Loop": {
+          "type": "methodology",
+          "synopsis": "sensing-comparing-correcting cycles, adaptive stability, attractor pursuit",
+          "logic_chain": {
+            "type": "logicalChain",
+            "label": "Cybernetic_Feedback_Loop_CoT",
+            "narrative": "Sense > compare > correct > implement > reassess"
           }
-        ]
+        }
       }
-    ]
+    }
   },
   "Cognitive_Architecture_Reference": {
     "Purpose": "To provide Large Language Models with structured, selectable reasoning pathways so they can adaptively choose academically vetted protocols for idea expansion, validation, and creative synthesis while minimizing hallucination.",
@@ -325,7 +383,7 @@
             ],
             "Synergistic_Compatibilities": "Works excellently for [Human-Centered Intelligence Design] when fused with [Hermeneutic_Circle_Interpretation] to keep narrative readings contextually grounded.",
             "Ideal_Use_Cases": [
-              "Crafting research narratives for intervention studies that follow hero\u2019s-journey arcs",
+              "Crafting research narratives for intervention studies that follow hero’s-journey arcs",
               "Reconstructing historical events through participant storytelling in oral history departments",
               "Framing UX research insights as evolving stories in experience design PhDs"
             ]
